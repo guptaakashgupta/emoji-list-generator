@@ -1,0 +1,2 @@
+[console_scripts]
+emoji-list-generator = emoji_list_generator.cli:main
